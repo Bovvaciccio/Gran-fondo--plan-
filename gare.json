@@ -1,0 +1,665 @@
+[
+ {
+  "name": "Nove Colli 2027",
+  "re": "nove\\s*colli",
+  "km": [
+   185,
+   210
+  ],
+  "yr": 2027,
+  "date": "2027-05-23",
+  "start": "06:00",
+  "max": 12,
+  "cuts": [
+   {
+    "n": "Le Ville di Montetiffi",
+    "km": 99,
+    "at": "11:45"
+   }
+  ],
+  "fees": [
+   {
+    "eur": 110,
+    "until": "2027-01-15"
+   },
+   {
+    "eur": 120,
+    "until": "2027-04-15"
+   },
+   {
+    "eur": 130,
+    "until": "2027-05-03"
+   },
+   {
+    "eur": 150,
+    "until": "2027-05-22"
+   }
+  ],
+  "inc": [
+   "maglia tecnica",
+   "ristori",
+   "pasta party",
+   "assistenza meccanica e medica",
+   "docce",
+   "parcheggio bici"
+  ],
+  "note": "Controllata il 29 dicembre 2026. Alle 6 parte solo la prima griglia, le altre a seguire: correggi l'ora con la tua, perché il cancello è a orario fisso.",
+  "src": [
+   "https://www.novecolli.it/regolamento.php",
+   "https://www.novecolli.it/"
+  ],
+  "climbs": []
+ },
+ {
+  "name": "Gavia e Mortirolo 2027",
+  "re": "gavia.*mortirolo|mortirolo.*gavia",
+  "km": [
+   110,
+   150
+  ],
+  "yr": 2027,
+  "date": "2027-07-04",
+  "start": "07:00",
+  "cuts": [
+   {
+    "n": "Passo Gavia",
+    "km": 21.6,
+    "at": "10:30",
+    "road": true
+   },
+   {
+    "n": "Passo Mortirolo",
+    "km": 88.5,
+    "at": "12:30",
+    "road": true
+   }
+  ],
+  "climbs": [
+   {
+    "n": "Gavia",
+    "km": 21.6
+   },
+   {
+    "n": "Mortirolo",
+    "km": 88.5
+   }
+  ],
+  "fees": [
+   {
+    "eur": 70,
+    "until": "2027-02-28"
+   },
+   {
+    "eur": 80,
+    "until": "2027-05-31"
+   },
+   {
+    "eur": 85,
+    "until": "2027-06-30"
+   },
+   {
+    "eur": 90,
+    "until": "2027-07-04"
+   }
+  ],
+  "inc": [
+   "pacco gara",
+   "ristori",
+   "pasta party",
+   "assistenza meccanica e sanitaria",
+   "docce",
+   "parco chiuso"
+  ],
+  "note": "Controllata il 29 dicembre 2026. Il sito non indica cancelli né tempo massimo.",
+  "src": [
+   "https://www.granfondogaviaemortirolo.it/info-e-programma/",
+   "https://www.granfondogaviaemortirolo.it/iscrizioni/"
+  ]
+ },
+ {
+  "name": "Tre Valli Varesine",
+  "re": "tre\\s*valli\\s*varesin",
+  "km": [
+   118,
+   134
+  ],
+  "yr": 2026,
+  "next": 1,
+  "start": "09:00",
+  "cuts": [
+   {
+    "n": "Bosco Montegrino, bivio col medio",
+    "km": 43,
+    "at": "12:00"
+   }
+  ],
+  "climbs": [
+   {
+    "n": "Alpe del Tedesco",
+    "km": 17
+   },
+   {
+    "n": "Ardena",
+    "km": 33
+   }
+  ],
+  "note": "Dati dell'edizione 2026, controllati il 29 dicembre 2026: quelli del 2027 vanno riverificati. Chi passa al bivio dopo le 12 deve fare il medio. Si parte a scaglioni dalle 9:00 alle 9:40: correggi l'ora con la tua.",
+  "src": [
+   "https://trevallivaresine.info/wp-content/uploads/2026/09/Raceguide_3_valli_2026-1.pdf"
+  ],
+  "fees": [],
+  "inc": []
+ },
+ {
+  "name": "Sportful Dolomiti Race 2027, granfondo",
+  "km": [
+   190,
+   215
+  ],
+  "cuts": [
+   {
+    "n": "Le Miotte, Rivamonte (km stimato)",
+    "km": 45,
+    "at": "10:15"
+   },
+   {
+    "n": "Agordo, bivio Valcozzena (km stimato)",
+    "km": 123,
+    "at": "14:30"
+   }
+  ],
+  "climbs": [
+   {
+    "n": "Forcella Franche",
+    "km": 42.5
+   },
+   {
+    "n": "Staulanza",
+    "km": 91
+   },
+   {
+    "n": "Duran",
+    "km": 112
+   },
+   {
+    "n": "Aurine",
+    "km": 137
+   },
+   {
+    "n": "Cereda",
+    "km": 148
+   }
+  ],
+  "note": "Controllata il 29 dicembre 2026. Il regolamento dà gli orari dei cancelli ma non i km: qui sono stimati dalle località, verificali sulla traccia.",
+  "yr": 2027,
+  "date": "2027-06-20",
+  "re": "sportful|dolomiti\\s*race",
+  "start": "07:00",
+  "max": 12.5,
+  "fees": [
+   {
+    "eur": 80,
+    "until": "2027-04-15"
+   },
+   {
+    "eur": 95,
+    "until": "2027-06-14"
+   },
+   {
+    "eur": 110,
+    "until": "2027-06-19"
+   }
+  ],
+  "src": [
+   "https://www.sportfuldolomitirace.it/regolamento/"
+  ],
+  "inc": []
+ },
+ {
+  "name": "Sportful Dolomiti Race 2027, mediofondo",
+  "km": [
+   115,
+   135
+  ],
+  "cuts": [
+   {
+    "n": "Le Miotte, Rivamonte (km stimato)",
+    "km": 45,
+    "at": "10:15"
+   }
+  ],
+  "climbs": [
+   {
+    "n": "Forcella Franche",
+    "km": 43
+   },
+   {
+    "n": "Aurine",
+    "km": 57.5
+   },
+   {
+    "n": "Cereda",
+    "km": 72.5
+   },
+   {
+    "n": "Croce d'Aune",
+    "km": 109
+   }
+  ],
+  "note": "Controllata il 29 dicembre 2026. Il regolamento dà l'orario del cancello ma non il km: qui è stimato dalla località.",
+  "yr": 2027,
+  "date": "2027-06-20",
+  "re": "sportful|dolomiti\\s*race",
+  "start": "07:00",
+  "max": 12.5,
+  "fees": [
+   {
+    "eur": 80,
+    "until": "2027-04-15"
+   },
+   {
+    "eur": 95,
+    "until": "2027-06-14"
+   },
+   {
+    "eur": 110,
+    "until": "2027-06-19"
+   }
+  ],
+  "src": [
+   "https://www.sportfuldolomitirace.it/regolamento/"
+  ],
+  "inc": []
+ },
+ {
+  "name": "La Stelvio Santini 2027, lungo",
+  "km": [
+   122,
+   138
+  ],
+  "cuts": [
+   {
+    "n": "Bormio, inizio Stelvio (km stimato)",
+    "km": 108.5,
+    "at": "14:30"
+   }
+  ],
+  "climbs": [
+   {
+    "n": "Stelvio",
+    "km": 130
+   }
+  ],
+  "note": "Controllata il 29 dicembre 2026. Il regolamento non indica l'ora di partenza: inseriscila tu. Il cancello è a Bormio, all'inizio dello Stelvio; il km è stimato.",
+  "yr": 2027,
+  "date": "2027-06-06",
+  "re": "stelvio.*santini|santini.*stelvio",
+  "start": null,
+  "src": [
+   "https://www.lastelviosantini.com/lastelviosantini/regolamento"
+  ],
+  "fees": [],
+  "inc": []
+ },
+ {
+  "name": "La Stelvio Santini 2027, medio",
+  "km": [
+   100,
+   116
+  ],
+  "cuts": [
+   {
+    "n": "Bormio, inizio Stelvio (km stimato)",
+    "km": 86.5,
+    "at": "14:30"
+   }
+  ],
+  "climbs": [
+   {
+    "n": "Stelvio",
+    "km": 108
+   }
+  ],
+  "note": "Controllata il 29 dicembre 2026. Il regolamento non indica l'ora di partenza: inseriscila tu. Il cancello è a Bormio, all'inizio dello Stelvio; il km è stimato.",
+  "yr": 2027,
+  "date": "2027-06-06",
+  "re": "stelvio.*santini|santini.*stelvio",
+  "start": null,
+  "src": [
+   "https://www.lastelviosantini.com/lastelviosantini/regolamento"
+  ],
+  "fees": [],
+  "inc": []
+ },
+ {
+  "name": "La Stelvio Santini 2027, corto",
+  "km": [
+   58,
+   70
+  ],
+  "cuts": [
+   {
+    "n": "Bormio, inizio Stelvio (km stimato)",
+    "km": 42.5,
+    "at": "14:30"
+   }
+  ],
+  "climbs": [
+   {
+    "n": "Stelvio",
+    "km": 64
+   }
+  ],
+  "note": "Controllata il 29 dicembre 2026. Il regolamento non indica l'ora di partenza: inseriscila tu. Il cancello è a Bormio, all'inizio dello Stelvio; il km è stimato.",
+  "yr": 2027,
+  "date": "2027-06-06",
+  "re": "stelvio.*santini|santini.*stelvio",
+  "start": null,
+  "src": [
+   "https://www.lastelviosantini.com/lastelviosantini/regolamento"
+  ],
+  "fees": [],
+  "inc": []
+ },
+ {
+  "name": "Granfondo Colnago Lake Garda 2027, lungo",
+  "km": [
+   132,
+   146
+  ],
+  "climbs": [
+   {
+    "n": "Navazzo",
+    "km": 47.2
+   },
+   {
+    "n": "Capovalle",
+    "km": 62
+   }
+  ],
+  "yr": 2027,
+  "date": "2027-04-11",
+  "re": "colnago|lake\\s*garda|lago\\s*di\\s*garda",
+  "start": "07:30",
+  "src": [
+   "https://www.lakegardacyclingfestival.com/granfondo-colnago-regolamento/",
+   "https://www.lakegardacyclingfestival.com/granfondo-colnago-percorso-lungo/"
+  ],
+  "note": "Controllata il 29 dicembre 2026. Il regolamento non indica cancelli né tempo massimo. Chi parte prima dell'orario della propria griglia viene squalificato.",
+  "cuts": [],
+  "fees": [],
+  "inc": []
+ },
+ {
+  "name": "Granfondo Colnago Lake Garda 2027, medio",
+  "km": [
+   100,
+   114
+  ],
+  "yr": 2027,
+  "date": "2027-04-11",
+  "re": "colnago|lake\\s*garda|lago\\s*di\\s*garda",
+  "start": "07:30",
+  "src": [
+   "https://www.lakegardacyclingfestival.com/granfondo-colnago-regolamento/",
+   "https://www.lakegardacyclingfestival.com/granfondo-colnago-percorso-lungo/"
+  ],
+  "note": "Controllata il 29 dicembre 2026. Il regolamento non indica cancelli né tempo massimo. Chi parte prima dell'orario della propria griglia viene squalificato.",
+  "cuts": [],
+  "climbs": [],
+  "fees": [],
+  "inc": []
+ },
+ {
+  "name": "Maratona dles Dolomites 2027, lungo",
+  "km": [
+   130,
+   144
+  ],
+  "cuts": [
+   {
+    "n": "Corvara, verso Campolongo",
+    "km": 55,
+    "at": "11:30"
+   },
+   {
+    "n": "Cernadoi, verso il Giau",
+    "km": 76,
+    "at": "11:50"
+   },
+   {
+    "n": "Arrivo",
+    "km": 137.5,
+    "at": "16:45"
+   }
+  ],
+  "note": "Controllata il 29 dicembre 2026. I gruppi partono in sequenza dalle 6:30, ma i cancelli valgono uguali per tutti. Dopo l'orario a Corvara si va al traguardo, a Cernadoi si passa sul medio.",
+  "yr": 2027,
+  "date": "2027-07-04",
+  "re": "maratona.*dolomit",
+  "start": "06:30",
+  "src": [
+   "https://www.maratona.it/it/regolamento-2027"
+  ],
+  "climbs": [],
+  "fees": [],
+  "inc": []
+ },
+ {
+  "name": "Maratona dles Dolomites 2027, medio",
+  "km": [
+   102,
+   112
+  ],
+  "cuts": [
+   {
+    "n": "Corvara, verso Campolongo",
+    "km": 55,
+    "at": "11:30"
+   },
+   {
+    "n": "Arrivo",
+    "km": 105.5,
+    "at": "16:45"
+   }
+  ],
+  "note": "Controllata il 29 dicembre 2026. I gruppi partono in sequenza dalle 6:30, ma i cancelli valgono uguali per tutti. Dopo l'orario a Corvara si va al traguardo.",
+  "yr": 2027,
+  "date": "2027-07-04",
+  "re": "maratona.*dolomit",
+  "start": "06:30",
+  "src": [
+   "https://www.maratona.it/it/regolamento-2027"
+  ],
+  "climbs": [],
+  "fees": [],
+  "inc": []
+ },
+ {
+  "name": "Maratona dles Dolomites 2027, Sellaronda",
+  "km": [
+   50,
+   60
+  ],
+  "cuts": [
+   {
+    "n": "Arrivo",
+    "km": 55,
+    "at": "13:00"
+   }
+  ],
+  "note": "Controllata il 29 dicembre 2026. I gruppi partono in sequenza dalle 6:30, ma i cancelli valgono uguali per tutti. ",
+  "yr": 2027,
+  "date": "2027-07-04",
+  "re": "maratona.*dolomit",
+  "start": "06:30",
+  "src": [
+   "https://www.maratona.it/it/regolamento-2027"
+  ],
+  "climbs": [],
+  "fees": [],
+  "inc": []
+ },
+ {
+  "name": "Marcialonga Cycling Craft 2027, granfondo",
+  "km": [
+   122,
+   142
+  ],
+  "max": 8.5,
+  "cuts": [
+   {
+    "n": "Passo Pampeago",
+    "km": 60,
+    "at": "12:30"
+   },
+   {
+    "n": "Predazzo",
+    "km": 80,
+    "at": "13:00"
+   },
+   {
+    "n": "Passo San Pellegrino",
+    "km": 100,
+    "at": "14:30"
+   }
+  ],
+  "climbs": [
+   {
+    "n": "Costalunga",
+    "km": 24.5
+   },
+   {
+    "n": "Pampeago",
+    "km": 59.5
+   }
+  ],
+  "note": "Controllata il 29 dicembre 2026. Chi passa da Predazzo dopo l'orario viene fermato sul medio.",
+  "yr": 2027,
+  "date": "2027-05-30",
+  "re": "marcialonga",
+  "start": "08:00",
+  "fees": [
+   {
+    "eur": 40,
+    "until": "2027-02-21"
+   },
+   {
+    "eur": 45,
+    "until": "2027-04-18"
+   },
+   {
+    "eur": 50,
+    "until": "2027-05-20"
+   },
+   {
+    "eur": 55,
+    "until": "2027-05-28"
+   },
+   {
+    "eur": 60,
+    "until": "2027-05-29"
+   }
+  ],
+  "src": [
+   "https://marcialonga.it/marcialonga_cycling/IT_regolamento.php",
+   "https://marcialonga.it/marcialonga_cycling/IT_faq.php"
+  ],
+  "inc": []
+ },
+ {
+  "name": "Marcialonga Cycling Craft 2027, mediofondo",
+  "km": [
+   73,
+   88
+  ],
+  "max": 6,
+  "cuts": [
+   {
+    "n": "Passo Pampeago",
+    "km": 60,
+    "at": "12:30"
+   }
+  ],
+  "climbs": [
+   {
+    "n": "Costalunga",
+    "km": 23.5
+   },
+   {
+    "n": "Pampeago",
+    "km": 59
+   }
+  ],
+  "note": "Controllata il 29 dicembre 2026. ",
+  "yr": 2027,
+  "date": "2027-05-30",
+  "re": "marcialonga",
+  "start": "08:00",
+  "fees": [
+   {
+    "eur": 40,
+    "until": "2027-02-21"
+   },
+   {
+    "eur": 45,
+    "until": "2027-04-18"
+   },
+   {
+    "eur": 50,
+    "until": "2027-05-20"
+   },
+   {
+    "eur": 55,
+    "until": "2027-05-28"
+   },
+   {
+    "eur": 60,
+    "until": "2027-05-29"
+   }
+  ],
+  "src": [
+   "https://marcialonga.it/marcialonga_cycling/IT_regolamento.php",
+   "https://marcialonga.it/marcialonga_cycling/IT_faq.php"
+  ],
+  "inc": []
+ },
+ {
+  "name": "Prosecco Cycling",
+  "re": "prosecco",
+  "km": [
+   92,
+   108
+  ],
+  "yr": 2026,
+  "next": 1,
+  "start": "08:30",
+  "note": "Dati dell'edizione 2026, controllati il 29 dicembre 2026: quelli del 2027 vanno riverificati. Non ho trovato cancelli. Chi arriva prima delle 11:50 esce dalla classifica.",
+  "src": [
+   "https://www.radiocorsaweb.it/new/prosecco-cycling-vince-anche-chi-pedala-piano/"
+  ],
+  "cuts": [],
+  "climbs": [],
+  "fees": [],
+  "inc": []
+ },
+ {
+  "name": "Granfondo Laigueglia 2027",
+  "re": "laigueglia",
+  "km": [
+   102,
+   120
+  ],
+  "yr": 2027,
+  "date": "2027-02-28",
+  "start": "09:00",
+  "climbs": [],
+  "note": "Controllata il 29 dicembre 2026. Il cronometro si ferma a Colla Micheri. Ristori a Onzo (km 45), Ligo (km 67) e Testico (km 100). Non ho trovato cancelli.",
+  "src": [
+   "https://granfondolaigueglia.it/en/from-the-cold-of-winter-to-the-warmth-of-the-riviera-gs-alpis-2027-season-kicks-off-on-february-28-with-the-29th-granfondo-laigueglia/"
+  ],
+  "cuts": [],
+  "fees": [],
+  "inc": []
+ }
+]
