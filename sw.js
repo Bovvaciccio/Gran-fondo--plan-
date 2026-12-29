@@ -1,5 +1,5 @@
 // Prima la rete, poi la copia salvata: chi è online ha sempre l'ultima versione, chi è offline usa quella vecchia.
-const V='piano-v1',F=['./','index.html','gare.json','manifest.webmanifest','icon-192.png','icon-512.png','font/barlow-400.woff2','font/barlow-600.woff2','font/barlow-condensed-600.woff2','font/barlow-condensed-800.woff2'];
+const V='piano-v2',F=['./','index.html','gare.json','manifest.webmanifest','icon-192.png','icon-512.png','font/barlow-400.woff2','font/barlow-600.woff2','font/barlow-condensed-600.woff2','font/barlow-condensed-800.woff2'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(F)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin)return;
